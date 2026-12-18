@@ -1,0 +1,10 @@
+Java 21 (source/target 21). В pom.xml по умолчанию задан JDK 25.
+[INFO] --- spotless:2.44.5:check (default-cli) @ practice-08 ---
+[INFO] Spotless.Java is keeping 6 files clean - 0 needs changes to be clean, 6 were already clean, 0 were skipped because caching determined they were already clean
+[INFO] --- checkstyle:3.6.0:check (default-cli) @ practice-08 ---
+[INFO] You have 0 Checkstyle violations.
+[INFO] Compiling 5 source files with javac [debug target 21] to target/classes
+[INFO] Compiling 1 source file with javac [debug target 21] to target/test-classes
+[INFO] Tests run: 5, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.148 s -- in PlayerServiceTest
+[INFO] Tests run: 5, Failures: 0, Errors: 0, Skipped: 0
+[INFO] BUILD SUCCESS
